@@ -1,0 +1,37 @@
+﻿# Datasets and downloaded archives
+/asteroid/
+/archive(1)/
+/archive(1).zip
+/datasets/
+
+# Virtual environments and local configuration
+/venv/
+/.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights and exported model binaries
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Training and inference outputs
+/runs/
+/outputs/
+/training_metrics.csv
+/training_summary.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
